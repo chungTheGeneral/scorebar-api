@@ -1,8 +1,8 @@
 {
   "players": [
     {
-      "name": "黃國權",
-      "handicap": 32,
+      "name": "李艾倫",
+      "handicap": 0,
       "score": 0,
       "gameWon": 0,
       "highBreak": 0,
@@ -21,8 +21,8 @@
       "branch": "TM"
     },
     {
-      "name": "袁劼",
-      "handicap": 34,
+      "name": "周永泰",
+      "handicap": 0,
       "score": 0,
       "gameWon": 0,
       "highBreak": 0,
@@ -44,8 +44,8 @@
   "game": [
     {
       "id": "1",
-      "Title": "名將盃D2站",
-      "TotalGame": "9",
+      "Title": "香港桌球大師賽2027-旺角名將站",
+      "TotalGame": "5",
       "ColorScheme": "gold"
     }
   ]
